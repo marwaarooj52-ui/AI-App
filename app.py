@@ -77,7 +77,7 @@ if st.button("✨ Generate Quiz", use_container_width=True):
             with st.spinner("AI is generating your quiz..."):
 
                 response = client.chat.completions.create(
-                    model=model="openai/gpt-oss-120b",
+                    model= "openai/gpt-oss-120b",
                     messages=[
                         {
                             "role": "user",
